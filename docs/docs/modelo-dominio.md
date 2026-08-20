@@ -429,7 +429,6 @@ La factura debe estar asociada a un pedido y reflejar el total calculado del mis
 
 ### Estado de Pedido
 
-- Carrito
 - Pendiente de Pago
 - Pagado
 - Despachado
@@ -511,14 +510,6 @@ La factura debe estar asociada a un pedido y reflejar el total calculado del mis
              ▼
         Requiere envío
 
-                    Usuario
-                       │
-       ┌───────────────┼────────────────┐
-       │       │       │        │       │
-       ▼       ▼       ▼        ▼       ▼
-  Comprador Vendedor Admin. Operador Supervisor
-
-
 ## 11. Ciclo de vida del pedido
 
 El pedido sigue una secuencia controlada de estados:
@@ -540,8 +531,6 @@ Entregado
    │
    ▼
 Finalizado
-
----
 
 ## 12. Coherencia con la especificación funcional
 
