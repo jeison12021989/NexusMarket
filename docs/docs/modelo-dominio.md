@@ -458,7 +458,7 @@ La factura debe estar asociada a un pedido y reflejar el total calculado del mis
 - Pendiente
 - Procesado
 
-- ## 10. Modelo conceptual del dominio
+## 10. Modelo conceptual del dominio
 
 ```text
                            ┌───────────────┐
@@ -518,11 +518,7 @@ La factura debe estar asociada a un pedido y reflejar el total calculado del mis
        ▼       ▼       ▼        ▼       ▼
   Comprador Vendedor Admin. Operador Supervisor
 
-# PASO 12 — AGREGAR EL CICLO DEL PEDIDO
 
-Después agrega:
-
-```markdown
 ## 11. Ciclo de vida del pedido
 
 El pedido sigue una secuencia controlada de estados:
@@ -547,11 +543,6 @@ Finalizado
 
 ---
 
-# PASO 13 — AGREGAR LA TRAZABILIDAD
-
-Finalmente, agrega:
-
-```markdown
 ## 12. Coherencia con la especificación funcional
 
 El modelo de dominio representa los principales procesos definidos en la especificación funcional de NexusMarket:
