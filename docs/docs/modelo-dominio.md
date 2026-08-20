@@ -506,9 +506,10 @@ La factura debe estar asociada a un pedido y reflejar el total calculado del mis
              ┌──────┴──────┐
              ▼             ▼
       Producto Físico   Producto Digital
-             │
-             ▼
-        Requiere envío
+             │                 │
+             ▼                 ▼
+     Requiere envío       No requiere envío
+
 
 ## 11. Ciclo de vida del pedido
 
